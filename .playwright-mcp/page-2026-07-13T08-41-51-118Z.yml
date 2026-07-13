@@ -1,0 +1,290 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e9]:
+      - heading "GlobalFX" [level=1] [ref=e10]
+      - generic [ref=e11]: 多国货币转换器
+    - generic [ref=e12]:
+      - generic [ref=e13]: 汇率更新
+      - text: 7/13 16:41
+  - main [ref=e14]:
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]: 付出
+        - button "MAX" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: 🇺🇸
+          - generic [ref=e22]:
+            - generic [ref=e23]: USD
+            - generic [ref=e24]: 美元
+        - generic [ref=e27]:
+          - textbox "0.00" [ref=e28]: 1,000
+          - generic: $
+    - generic [ref=e29]:
+      - button "交换货币" [ref=e30] [cursor=pointer]
+      - generic [ref=e34]: 1 USD = 7.1942 CNY
+    - generic [ref=e35]:
+      - generic [ref=e36]: 收到
+      - generic [ref=e38]:
+        - generic [ref=e39] [cursor=pointer]:
+          - generic [ref=e40]: 🇨🇳
+          - generic [ref=e41]:
+            - generic [ref=e42]: CNY
+            - generic [ref=e43]: 人民币
+        - generic [ref=e46]:
+          - textbox "0.00" [ref=e47]: 7,194.2446
+          - generic: ¥
+    - generic [ref=e48]:
+      - generic [ref=e49]:
+        - generic [ref=e50]: 中间汇率
+        - generic [ref=e51]: 1 USD = 7.194245 CNY
+      - generic [ref=e52]:
+        - generic [ref=e53]: 转换金额
+        - generic [ref=e54]: $1,000.00 → ¥7,194.24
+  - generic [ref=e55]:
+    - generic [ref=e56]: 快捷金额
+    - generic [ref=e57]:
+      - button "100" [ref=e58] [cursor=pointer]
+      - button "500" [ref=e59] [cursor=pointer]
+      - button "1,000" [ref=e60] [cursor=pointer]
+      - button "5,000" [ref=e61] [cursor=pointer]
+      - button "10,000" [ref=e62] [cursor=pointer]
+      - button "50,000" [ref=e63] [cursor=pointer]
+  - generic [ref=e64]:
+    - heading "热门货币对" [level=2] [ref=e65]
+    - generic [ref=e66]:
+      - generic [ref=e67] [cursor=pointer]:
+        - generic [ref=e68]: 🇺🇸 ↔ 🇨🇳
+        - generic [ref=e69]: USD/CNY
+        - generic [ref=e70]: "7.1942"
+      - generic [ref=e71] [cursor=pointer]:
+        - generic [ref=e72]: 🇪🇺 ↔ 🇨🇳
+        - generic [ref=e73]: EUR/CNY
+        - generic [ref=e74]: "7.8125"
+      - generic [ref=e75] [cursor=pointer]:
+        - generic [ref=e76]: 🇯🇵 ↔ 🇨🇳
+        - generic [ref=e77]: JPY/CNY
+        - generic [ref=e78]: "0.0465"
+      - generic [ref=e79] [cursor=pointer]:
+        - generic [ref=e80]: 🇬🇧 ↔ 🇨🇳
+        - generic [ref=e81]: GBP/CNY
+        - generic [ref=e82]: "9.0909"
+      - generic [ref=e83] [cursor=pointer]:
+        - generic [ref=e84]: 🇺🇸 ↔ 🇪🇺
+        - generic [ref=e85]: USD/EUR
+        - generic [ref=e86]: "0.9209"
+      - generic [ref=e87] [cursor=pointer]:
+        - generic [ref=e88]: 🇺🇸 ↔ 🇯🇵
+        - generic [ref=e89]: USD/JPY
+        - generic [ref=e90]: "154.6763"
+  - generic [ref=e91]:
+    - generic [ref=e92]:
+      - heading "汇率一览" [level=2] [ref=e93]
+      - textbox "搜索货币..." [ref=e98]
+    - generic [ref=e99]:
+      - generic [ref=e100] [cursor=pointer]:
+        - generic [ref=e101]:
+          - generic [ref=e102]: 🇨🇳
+          - generic [ref=e103]:
+            - generic [ref=e104]: CNY
+            - generic [ref=e105]: 人民币
+        - generic [ref=e106]: 7.1942 +0.21%
+      - generic [ref=e107] [cursor=pointer]:
+        - generic [ref=e108]:
+          - generic [ref=e109]: 🇪🇺
+          - generic [ref=e110]:
+            - generic [ref=e111]: EUR
+            - generic [ref=e112]: 欧元
+        - generic [ref=e113]: 0.9209 -0.63%
+      - generic [ref=e114] [cursor=pointer]:
+        - generic [ref=e115]:
+          - generic [ref=e116]: 🇬🇧
+          - generic [ref=e117]:
+            - generic [ref=e118]: GBP
+            - generic [ref=e119]: 英镑
+        - generic [ref=e120]: 0.7914 +0.58%
+      - generic [ref=e121] [cursor=pointer]:
+        - generic [ref=e122]:
+          - generic [ref=e123]: 🇯🇵
+          - generic [ref=e124]:
+            - generic [ref=e125]: JPY
+            - generic [ref=e126]: 日元
+        - generic [ref=e127]: 154.6763 -0.58%
+      - generic [ref=e128] [cursor=pointer]:
+        - generic [ref=e129]:
+          - generic [ref=e130]: 🇰🇷
+          - generic [ref=e131]:
+            - generic [ref=e132]: KRW
+            - generic [ref=e133]: 韩元
+        - generic [ref=e134]: 1,384.8921 -0.05%
+      - generic [ref=e135] [cursor=pointer]:
+        - generic [ref=e136]:
+          - generic [ref=e137]: 🇭🇰
+          - generic [ref=e138]:
+            - generic [ref=e139]: HKD
+            - generic [ref=e140]: 港币
+        - generic [ref=e141]: 7.8417 -0.33%
+      - generic [ref=e142] [cursor=pointer]:
+        - generic [ref=e143]:
+          - generic [ref=e144]: 🇹🇼
+          - generic [ref=e145]:
+            - generic [ref=e146]: TWD
+            - generic [ref=e147]: 新台币
+        - generic [ref=e148]: 32.1583 -0.34%
+      - generic [ref=e149] [cursor=pointer]:
+        - generic [ref=e150]:
+          - generic [ref=e151]: 🇸🇬
+          - generic [ref=e152]:
+            - generic [ref=e153]: SGD
+            - generic [ref=e154]: 新加坡元
+        - generic [ref=e155]: 1.3597 -0.23%
+      - generic [ref=e156] [cursor=pointer]:
+        - generic [ref=e157]:
+          - generic [ref=e158]: 🇦🇺
+          - generic [ref=e159]:
+            - generic [ref=e160]: AUD
+            - generic [ref=e161]: 澳元
+        - generic [ref=e162]: 1.5468 -0.38%
+      - generic [ref=e163] [cursor=pointer]:
+        - generic [ref=e164]:
+          - generic [ref=e165]: 🇳🇿
+          - generic [ref=e166]:
+            - generic [ref=e167]: NZD
+            - generic [ref=e168]: 新西兰元
+        - generic [ref=e169]: 1.6691 +0.02%
+      - generic [ref=e170] [cursor=pointer]:
+        - generic [ref=e171]:
+          - generic [ref=e172]: 🇨🇦
+          - generic [ref=e173]:
+            - generic [ref=e174]: CAD
+            - generic [ref=e175]: 加元
+        - generic [ref=e176]: 1.3813 -0.07%
+      - generic [ref=e177] [cursor=pointer]:
+        - generic [ref=e178]:
+          - generic [ref=e179]: 🇨🇭
+          - generic [ref=e180]:
+            - generic [ref=e181]: CHF
+            - generic [ref=e182]: 瑞士法郎
+        - generic [ref=e183]: 0.8489 +0.20%
+      - generic [ref=e184] [cursor=pointer]:
+        - generic [ref=e185]:
+          - generic [ref=e186]: 🇹🇭
+          - generic [ref=e187]:
+            - generic [ref=e188]: THB
+            - generic [ref=e189]: 泰铢
+        - generic [ref=e190]: 35.3957 +0.84%
+      - generic [ref=e191] [cursor=pointer]:
+        - generic [ref=e192]:
+          - generic [ref=e193]: 🇲🇾
+          - generic [ref=e194]:
+            - generic [ref=e195]: MYR
+            - generic [ref=e196]: 马来西亚林吉特
+        - generic [ref=e197]: 4.6187 +0.61%
+      - generic [ref=e198] [cursor=pointer]:
+        - generic [ref=e199]:
+          - generic [ref=e200]: 🇮🇳
+          - generic [ref=e201]:
+            - generic [ref=e202]: INR
+            - generic [ref=e203]: 印度卢比
+        - generic [ref=e204]: 84.0288 -0.53%
+      - generic [ref=e205] [cursor=pointer]:
+        - generic [ref=e206]:
+          - generic [ref=e207]: 🇷🇺
+          - generic [ref=e208]:
+            - generic [ref=e209]: RUB
+            - generic [ref=e210]: 俄罗斯卢布
+        - generic [ref=e211]: 94.3885 +0.05%
+      - generic [ref=e212] [cursor=pointer]:
+        - generic [ref=e213]:
+          - generic [ref=e214]: 🇧🇷
+          - generic [ref=e215]:
+            - generic [ref=e216]: BRL
+            - generic [ref=e217]: 巴西雷亚尔
+        - generic [ref=e218]: 5.6259 -0.11%
+      - generic [ref=e219] [cursor=pointer]:
+        - generic [ref=e220]:
+          - generic [ref=e221]: 🇿🇦
+          - generic [ref=e222]:
+            - generic [ref=e223]: ZAR
+            - generic [ref=e224]: 南非兰特
+        - generic [ref=e225]: 19.0647 -0.51%
+      - generic [ref=e226] [cursor=pointer]:
+        - generic [ref=e227]:
+          - generic [ref=e228]: 🇦🇪
+          - generic [ref=e229]:
+            - generic [ref=e230]: AED
+            - generic [ref=e231]: 阿联酋迪拉姆
+        - generic [ref=e232]: 3.6691 +0.33%
+      - generic [ref=e233] [cursor=pointer]:
+        - generic [ref=e234]:
+          - generic [ref=e235]: 🇸🇦
+          - generic [ref=e236]:
+            - generic [ref=e237]: SAR
+            - generic [ref=e238]: 沙特里亚尔
+        - generic [ref=e239]: 3.7482 -0.07%
+      - generic [ref=e240] [cursor=pointer]:
+        - generic [ref=e241]:
+          - generic [ref=e242]: 🇵🇱
+          - generic [ref=e243]:
+            - generic [ref=e244]: PLN
+            - generic [ref=e245]: 波兰兹罗提
+        - generic [ref=e246]: 4.0647 -0.43%
+      - generic [ref=e247] [cursor=pointer]:
+        - generic [ref=e248]:
+          - generic [ref=e249]: 🇸🇪
+          - generic [ref=e250]:
+            - generic [ref=e251]: SEK
+            - generic [ref=e252]: 瑞典克朗
+        - generic [ref=e253]: 10.9353 -0.96%
+      - generic [ref=e254] [cursor=pointer]:
+        - generic [ref=e255]:
+          - generic [ref=e256]: 🇳🇴
+          - generic [ref=e257]:
+            - generic [ref=e258]: NOK
+            - generic [ref=e259]: 挪威克朗
+        - generic [ref=e260]: 11.3669 -0.63%
+      - generic [ref=e261] [cursor=pointer]:
+        - generic [ref=e262]:
+          - generic [ref=e263]: 🇩🇰
+          - generic [ref=e264]:
+            - generic [ref=e265]: DKK
+            - generic [ref=e266]: 丹麦克朗
+        - generic [ref=e267]: 6.8921 +0.07%
+      - generic [ref=e268] [cursor=pointer]:
+        - generic [ref=e269]:
+          - generic [ref=e270]: 🇵🇭
+          - generic [ref=e271]:
+            - generic [ref=e272]: PHP
+            - generic [ref=e273]: 菲律宾比索
+        - generic [ref=e274]: 58.4173 +0.83%
+      - generic [ref=e275] [cursor=pointer]:
+        - generic [ref=e276]:
+          - generic [ref=e277]: 🇮🇩
+          - generic [ref=e278]:
+            - generic [ref=e279]: IDR
+            - generic [ref=e280]: 印尼盾
+        - generic [ref=e281]: 16,244.6043 -0.64%
+      - generic [ref=e282] [cursor=pointer]:
+        - generic [ref=e283]:
+          - generic [ref=e284]: 🇻🇳
+          - generic [ref=e285]:
+            - generic [ref=e286]: VND
+            - generic [ref=e287]: 越南盾
+        - generic [ref=e288]: 25,539.5683 +0.27%
+      - generic [ref=e289] [cursor=pointer]:
+        - generic [ref=e290]:
+          - generic [ref=e291]: 🇹🇷
+          - generic [ref=e292]:
+            - generic [ref=e293]: TRY
+            - generic [ref=e294]: 土耳其里拉
+        - generic [ref=e295]: 34.8921 +0.25%
+      - generic [ref=e296] [cursor=pointer]:
+        - generic [ref=e297]:
+          - generic [ref=e298]: 🇲🇽
+          - generic [ref=e299]:
+            - generic [ref=e300]: MXN
+            - generic [ref=e301]: 墨西哥比索
+        - generic [ref=e302]: 19.2806 +0.19%
+  - contentinfo [ref=e303]:
+    - paragraph [ref=e304]: 汇率数据仅供参考，不作为交易依据
+    - paragraph [ref=e305]: 数据来源：ExchangeRate-API

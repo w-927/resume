@@ -1,0 +1,265 @@
+- generic [active] [ref=f4e1]:
+  - navigation [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - generic [ref=f4e4]: <
+      - generic [ref=f4e5]: RESUME
+      - generic [ref=f4e6]: />
+    - list [ref=f4e7]:
+      - listitem [ref=f4e8]:
+        - link "首页" [ref=f4e9] [cursor=pointer]:
+          - /url: "#hero"
+      - listitem [ref=f4e10]:
+        - link "关于我" [ref=f4e11] [cursor=pointer]:
+          - /url: "#about"
+      - listitem [ref=f4e12]:
+        - link "技能" [ref=f4e13] [cursor=pointer]:
+          - /url: "#skills"
+      - listitem [ref=f4e14]:
+        - link "经历" [ref=f4e15] [cursor=pointer]:
+          - /url: "#experience"
+      - listitem [ref=f4e16]:
+        - link "项目" [ref=f4e17] [cursor=pointer]:
+          - /url: "#projects"
+      - listitem [ref=f4e18]:
+        - link "教育" [ref=f4e19] [cursor=pointer]:
+          - /url: "#education"
+      - listitem [ref=f4e20]:
+        - link "联系" [ref=f4e21] [cursor=pointer]:
+          - /url: "#contact"
+  - generic [ref=f4e23]:
+    - generic [ref=f4e24]:
+      - generic [ref=f4e25]: ">"
+      - generic [ref=f4e26]: _
+    - heading "张三" [level=1] [ref=f4e27]
+    - paragraph [ref=f4e28]: 全栈开发工程师
+    - generic [ref=f4e29]:
+      - generic [ref=f4e30]: "# 前端开发"
+      - generic [ref=f4e31]: "# 后端架构"
+      - generic [ref=f4e32]: "# 云计算"
+    - generic [ref=f4e33]:
+      - link "了解我" [ref=f4e34] [cursor=pointer]:
+        - /url: "#about"
+      - link "联系我" [ref=f4e35] [cursor=pointer]:
+        - /url: "#contact"
+    - generic [ref=f4e36]: 向下滚动
+  - generic [ref=f4e40]:
+    - heading "< 关于我 />" [level=2] [ref=f4e41]:
+      - generic [ref=f4e42]: <
+      - generic [ref=f4e43]: 关于我
+      - generic [ref=f4e44]: />
+    - generic [ref=f4e45]:
+      - generic [ref=f4e46]: Z
+      - generic [ref=f4e51]:
+        - paragraph [ref=f4e52]: 拥有 5 年以上全栈开发经验，专注于构建高性能、可扩展的 Web 应用。 擅长从零搭建项目架构，精通前后端技术栈，对系统设计与代码质量有执着追求。
+        - generic [ref=f4e53]:
+          - generic [ref=f4e54]:
+            - generic [ref=f4e55]: "0"
+            - generic [ref=f4e56]: +
+            - generic [ref=f4e57]: 年经验
+          - generic [ref=f4e58]:
+            - generic [ref=f4e59]: "0"
+            - generic [ref=f4e60]: +
+            - generic [ref=f4e61]: 完成项目
+          - generic [ref=f4e62]:
+            - generic [ref=f4e63]: "0"
+            - generic [ref=f4e64]: +
+            - generic [ref=f4e65]: 合作客户
+  - generic [ref=f4e67]:
+    - heading "< 技能栈 />" [level=2] [ref=f4e68]:
+      - generic [ref=f4e69]: <
+      - generic [ref=f4e70]: 技能栈
+      - generic [ref=f4e71]: />
+    - generic [ref=f4e72]:
+      - generic [ref=f4e73]:
+        - heading "# 前端" [level=3] [ref=f4e74]
+        - generic [ref=f4e75]:
+          - generic [ref=f4e77]:
+            - generic [ref=f4e78]: React / Vue
+            - generic [ref=f4e79]: 95%
+          - generic [ref=f4e82]:
+            - generic [ref=f4e83]: TypeScript
+            - generic [ref=f4e84]: 90%
+          - generic [ref=f4e87]:
+            - generic [ref=f4e88]: CSS / Tailwind
+            - generic [ref=f4e89]: 85%
+      - generic [ref=f4e91]:
+        - heading "# 后端" [level=3] [ref=f4e92]
+        - generic [ref=f4e93]:
+          - generic [ref=f4e95]:
+            - generic [ref=f4e96]: Node.js / Python
+            - generic [ref=f4e97]: 90%
+          - generic [ref=f4e100]:
+            - generic [ref=f4e101]: Go / Java
+            - generic [ref=f4e102]: 85%
+          - generic [ref=f4e105]:
+            - generic [ref=f4e106]: GraphQL / REST
+            - generic [ref=f4e107]: 80%
+      - generic [ref=f4e109]:
+        - heading "# DevOps & 云" [level=3] [ref=f4e110]
+        - generic [ref=f4e111]:
+          - generic [ref=f4e113]:
+            - generic [ref=f4e114]: Docker / K8s
+            - generic [ref=f4e115]: 85%
+          - generic [ref=f4e118]:
+            - generic [ref=f4e119]: AWS / GCP
+            - generic [ref=f4e120]: 80%
+          - generic [ref=f4e123]:
+            - generic [ref=f4e124]: CI/CD 流水线
+            - generic [ref=f4e125]: 75%
+      - generic [ref=f4e127]:
+        - heading "# 数据库" [level=3] [ref=f4e128]
+        - generic [ref=f4e129]:
+          - generic [ref=f4e131]:
+            - generic [ref=f4e132]: PostgreSQL
+            - generic [ref=f4e133]: 90%
+          - generic [ref=f4e136]:
+            - generic [ref=f4e137]: MongoDB / Redis
+            - generic [ref=f4e138]: 85%
+          - generic [ref=f4e141]:
+            - generic [ref=f4e142]: Elasticsearch
+            - generic [ref=f4e143]: 70%
+  - generic [ref=f4e146]:
+    - heading "< 工作经历 />" [level=2] [ref=f4e147]:
+      - generic [ref=f4e148]: <
+      - generic [ref=f4e149]: 工作经历
+      - generic [ref=f4e150]: />
+    - generic [ref=f4e151]:
+      - generic [ref=f4e152]:
+        - generic [ref=f4e154]: 2022 - 至今
+        - generic [ref=f4e155]:
+          - heading "高级全栈工程师" [level=3] [ref=f4e156]
+          - heading "科技无限有限公司" [level=4] [ref=f4e157]
+          - paragraph [ref=f4e158]: 负责核心产品的前后端架构设计与开发，主导微服务拆分与重构，将系统响应时间优化 60%。带领 5 人团队完成多个重要项目交付。
+          - generic [ref=f4e159]:
+            - generic [ref=f4e160]: React
+            - generic [ref=f4e161]: Node.js
+            - generic [ref=f4e162]: Kubernetes
+      - generic [ref=f4e163]:
+        - generic [ref=f4e165]: 2020 - 2022
+        - generic [ref=f4e166]:
+          - heading "全栈工程师" [level=3] [ref=f4e167]
+          - heading "数据智慧科技有限公司" [level=4] [ref=f4e168]
+          - paragraph [ref=f4e169]: 参与大型 SaaS 平台开发，负责数据可视化模块与 API 网关设计，实现实时数据处理看板，服务日均百万级请求。
+          - generic [ref=f4e170]:
+            - generic [ref=f4e171]: Vue
+            - generic [ref=f4e172]: Python
+            - generic [ref=f4e173]: PostgreSQL
+      - generic [ref=f4e174]:
+        - generic [ref=f4e176]: 2018 - 2020
+        - generic [ref=f4e177]:
+          - heading "前端开发工程师" [level=3] [ref=f4e178]
+          - heading "创新互联有限公司" [level=4] [ref=f4e179]
+          - paragraph [ref=f4e180]: 负责公司主要产品的前端开发，从 jQuery 项目迁移至 React 技术栈，建立组件库与设计系统，提升开发效率 40%。
+          - generic [ref=f4e181]:
+            - generic [ref=f4e182]: React
+            - generic [ref=f4e183]: TypeScript
+            - generic [ref=f4e184]: Webpack
+  - generic [ref=f4e186]:
+    - heading "< 项目展示 />" [level=2] [ref=f4e187]:
+      - generic [ref=f4e188]: <
+      - generic [ref=f4e189]: 项目展示
+      - generic [ref=f4e190]: />
+    - generic [ref=f4e191]:
+      - generic [ref=f4e192]:
+        - generic [ref=f4e193]:
+          - generic [ref=f4e194]: 📁
+          - generic [ref=f4e195]:
+            - link "🔗" [ref=f4e196] [cursor=pointer]:
+              - /url: "#"
+            - link "🔗" [ref=f4e197] [cursor=pointer]:
+              - /url: "#"
+        - heading "云原生监控平台" [level=3] [ref=f4e198]
+        - paragraph [ref=f4e199]: 基于微服务架构的分布式系统监控平台，支持实时指标采集、告警规则配置与自动化运维。
+        - generic [ref=f4e200]:
+          - generic [ref=f4e201]: Go
+          - generic [ref=f4e202]: React
+          - generic [ref=f4e203]: Prometheus
+          - generic [ref=f4e204]: K8s
+      - generic [ref=f4e205]:
+        - generic [ref=f4e206]:
+          - generic [ref=f4e207]: 📁
+          - generic [ref=f4e208]:
+            - link "🔗" [ref=f4e209] [cursor=pointer]:
+              - /url: "#"
+            - link "🔗" [ref=f4e210] [cursor=pointer]:
+              - /url: "#"
+        - heading "AI 智能客服系统" [level=3] [ref=f4e211]
+        - paragraph [ref=f4e212]: 基于大语言模型的智能客服平台，支持多轮对话、知识库检索与工单自动分配，日均处理 10 万+ 对话。
+        - generic [ref=f4e213]:
+          - generic [ref=f4e214]: Python
+          - generic [ref=f4e215]: Vue
+          - generic [ref=f4e216]: LLM
+          - generic [ref=f4e217]: Redis
+      - generic [ref=f4e218]:
+        - generic [ref=f4e219]:
+          - generic [ref=f4e220]: 📁
+          - generic [ref=f4e221]:
+            - link "🔗" [ref=f4e222] [cursor=pointer]:
+              - /url: "#"
+            - link "🔗" [ref=f4e223] [cursor=pointer]:
+              - /url: "#"
+        - heading "实时数据可视化平台" [level=3] [ref=f4e224]
+        - paragraph [ref=f4e225]: 拖拽式数据看板构建工具，支持多种数据源接入与实时刷新，提供丰富的图表组件与交互式分析能力。
+        - generic [ref=f4e226]:
+          - generic [ref=f4e227]: React
+          - generic [ref=f4e228]: D3.js
+          - generic [ref=f4e229]: WebSocket
+          - generic [ref=f4e230]: Node.js
+  - generic [ref=f4e232]:
+    - heading "< 教育背景 />" [level=2] [ref=f4e233]:
+      - generic [ref=f4e234]: <
+      - generic [ref=f4e235]: 教育背景
+      - generic [ref=f4e236]: />
+    - generic [ref=f4e237]:
+      - generic [ref=f4e238]:
+        - generic [ref=f4e239]: 🎓
+        - heading "计算机科学与技术 硕士" [level=3] [ref=f4e240]
+        - heading "清华大学" [level=4] [ref=f4e241]
+        - paragraph [ref=f4e242]: 研究方向：分布式系统与云计算，发表 SCI 论文 3 篇，获国家奖学金。
+        - text: 2016 - 2018
+      - generic [ref=f4e243]:
+        - generic [ref=f4e244]: 🎓
+        - heading "软件工程 学士" [level=3] [ref=f4e245]
+        - heading "北京大学" [level=4] [ref=f4e246]
+        - paragraph [ref=f4e247]: GPA 3.8/4.0，ACM 竞赛银奖，校级优秀毕业生。
+        - text: 2012 - 2016
+  - generic [ref=f4e249]:
+    - heading "< 联系我 />" [level=2] [ref=f4e250]:
+      - generic [ref=f4e251]: <
+      - generic [ref=f4e252]: 联系我
+      - generic [ref=f4e253]: />
+    - generic [ref=f4e254]:
+      - generic [ref=f4e255]:
+        - generic [ref=f4e256]:
+          - generic [ref=f4e257]: 📧
+          - generic [ref=f4e258]:
+            - heading "邮箱" [level=4] [ref=f4e259]
+            - paragraph [ref=f4e260]: zhangsan@example.com
+        - generic [ref=f4e261]:
+          - generic [ref=f4e262]: 📱
+          - generic [ref=f4e263]:
+            - heading "电话" [level=4] [ref=f4e264]
+            - paragraph [ref=f4e265]: +86 138-0000-0000
+        - generic [ref=f4e266]:
+          - generic [ref=f4e267]: 📍
+          - generic [ref=f4e268]:
+            - heading "地址" [level=4] [ref=f4e269]
+            - paragraph [ref=f4e270]: 中国 · 北京
+        - generic [ref=f4e271]:
+          - generic [ref=f4e272]: 🔗
+          - generic [ref=f4e273]:
+            - heading "GitHub" [level=4] [ref=f4e274]
+            - paragraph [ref=f4e275]: github.com/zhangsan
+      - generic [ref=f4e276]:
+        - textbox "姓名" [ref=f4e278]
+        - textbox "邮箱" [ref=f4e280]
+        - textbox "留言" [ref=f4e282]
+        - button "发送消息" [ref=f4e283] [cursor=pointer]
+  - contentinfo [ref=f4e284]:
+    - generic [ref=f4e286]:
+      - generic [ref=f4e287]:
+        - generic [ref=f4e288]: <
+        - generic [ref=f4e289]: RESUME
+        - generic [ref=f4e290]: />
+      - paragraph [ref=f4e291]: © 2024 张三 · 用 ❤️ 与代码构建
+  - button "↑"
